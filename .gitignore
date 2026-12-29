@@ -4,6 +4,7 @@ NightRun
 *.raw
 *.f32
 *.mp4
+!media/demo.mp4
 *.txt
 *.log
 assets/*.bin
