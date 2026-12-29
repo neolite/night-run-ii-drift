@@ -1,0 +1,10 @@
+.DS_Store
+*.app/
+NightRun
+*.raw
+*.f32
+*.mp4
+*.txt
+*.log
+assets/*.bin
+assets/*.wav
